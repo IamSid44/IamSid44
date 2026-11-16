@@ -22,6 +22,9 @@ endmodule
 - Undergraduate researcher at CVEST, IIIT Hyderabad
 - Ex-summer intern at Texas Instruments
 
+### Recently built
+- 🔩 [Cache-22](https://github.com/IamSid44/Cache-22): an out-of-order RISC-V processor, two instructions wide, behind a two-level cache hierarchy, checked instruction by instruction against a golden model
+
 ### Off the clock
 Formula 1 on a Sunday, tech news, and keeping up with current affairs.
 
